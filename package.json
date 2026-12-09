@@ -1,0 +1,26 @@
+{
+  "name": "dual-trend-web-geo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Astro static GEO evergreen knowledge base (pharma-beauty + ai-notes) for Cloudflare Pages.",
+  "engines": {
+    "node": ">=18.20.8"
+  },
+  "scripts": {
+    "sync": "node scripts/sync_llms_txt.mjs",
+    "predev": "node scripts/sync_llms_txt.mjs",
+    "dev": "astro dev",
+    "prebuild": "node scripts/clean_dist.mjs && node scripts/sync_llms_txt.mjs",
+    "build": "astro build",
+    "preview": "astro preview",
+    "verify": "node scripts/verify_dist.mjs",
+    "pack-to-md": "node scripts/pack_to_md.mjs"
+  },
+  "dependencies": {
+    "astro": "~5.18.2"
+  },
+  "devDependencies": {
+    "yaml": "^2.9.1"
+  }
+}

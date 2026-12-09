@@ -1,0 +1,46 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ArticleCard from './ArticleCard.astro';
+import { SITE_NAME, TRACKS, absoluteUrl } from '../../site.config.mjs';
+import { buildCollectionGraph } from '../lib/jsonld';
+import { getCategoryArticles, type Category } from '../lib/content';
+
+interface Props {
+  category: Category;
+}
+
+const { category } = Astro.props;
+const track = TRACKS[category];
+const entries = await getCategoryArticles(category);
+const path = `/${category}/`;
+const jsonLd = buildCollectionGraph({
+  path,
+  name: track.label,
+  description: track.description,
+  entries,
+  breadcrumb: [
+    { name: SITE_NAME, path: '/' },
+    { name: track.label, path },
+  ],
+  authors: entries.length > 0 ? [entries[0].data] : [],
+});
+---
+
+<BaseLayout title={track.label} description={track.description} canonical={absoluteUrl(path)} jsonLd={jsonLd}>
+  <nav class="breadcrumb" aria-label="麵包屑導覽">
+    <ol>
+      <li><a href="/">{SITE_NAME}</a></li>
+      <li aria-current="page">{track.label}</li>
+    </ol>
+  </nav>
+  <header class={`page-header track-${category}`}>
+    <p class="eyebrow">{track.badge}</p>
+    <h1>{track.label}</h1>
+    <p class="page-header__lead">{track.description}</p>
+    <p class="page-header__count">共 {entries.length} 篇常青文章</p>
+  </header>
+  <section aria-label={`${track.label}文章列表`} class="card-list">
+    {entries.map((e) => <ArticleCard entry={e} headingLevel={2} />)}
+    {entries.length === 0 && <p>目前尚無文章。</p>}
+  </section>
+</BaseLayout>

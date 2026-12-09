@@ -1,0 +1,53 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import { SITE_NAME, SITE_DESCRIPTION, CATEGORY_ORDER, TRACKS, absoluteUrl } from '../../site.config.mjs';
+import { buildCollectionGraph } from '../lib/jsonld';
+import { getAllArticles, getCategoryArticles, latestDate } from '../lib/content';
+
+const all = await getAllArticles();
+const tracks = await Promise.all(
+  CATEGORY_ORDER.map(async (c) => {
+    const entries = await getCategoryArticles(c);
+    return { category: c, meta: TRACKS[c], count: entries.length, updated: latestDate(entries) };
+  }),
+);
+const jsonLd = buildCollectionGraph({
+  path: '/',
+  name: SITE_NAME,
+  description: SITE_DESCRIPTION,
+  entries: all,
+});
+---
+
+<BaseLayout title={SITE_NAME} rawTitle description={SITE_DESCRIPTION} canonical={absoluteUrl('/')} jsonLd={jsonLd}>
+  <header class="hero">
+    <p class="eyebrow">雙軌常青知識庫</p>
+    <h1>{SITE_NAME}</h1>
+    <p class="hero__lead">{SITE_DESCRIPTION}</p>
+  </header>
+
+  <section class="track-grid" aria-labelledby="tracks-heading">
+    <h2 id="tracks-heading" class="sr-only">知識庫分類</h2>
+    {
+      tracks.map((t) => (
+        <a class={`track-card track-${t.category}`} href={`/${t.category}/`}>
+          <span class="track-card__badge">{t.meta.badge}</span>
+          <span class="track-card__title">{t.meta.label}</span>
+          <span class="track-card__desc">{t.meta.description}</span>
+          <span class="track-card__meta">
+            {t.count} 篇{t.updated && <> · 最後審閱 {t.updated}</>}
+          </span>
+        </a>
+      ))
+    }
+  </section>
+
+  <section class="latest" aria-labelledby="latest-heading">
+    <h2 id="latest-heading">最新實證文章</h2>
+    <div class="card-list">
+      {all.map((e) => <ArticleCard entry={e} showTrack />)}
+      {all.length === 0 && <p>目前尚無文章。</p>}
+    </div>
+  </section>
+</BaseLayout>

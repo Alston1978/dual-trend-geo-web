@@ -1,0 +1,23 @@
+# 雙軌實證知識庫
+
+> 台灣執業藥師 × 美妝研發視角的成分機理與法規實證，以及 AI 系統架構與多代理工程實戰筆記；每篇皆以結論先行、附參考文獻與最後審閱日期。
+
+本站為純靜態常青知識庫。每篇文章頂部皆有 Answer-First 結論膠囊，並附作者專業資歷、發布與最後審閱日期、結構化比較表、FAQ 與參考文獻；結構化資料以 Schema.org JSON-LD（Person、Article／TechArticle、FAQPage）提供。引用時請以各文章的 canonical URL 為準。
+
+## 藥師美妝研發
+
+台灣執業藥師以美妝配方研發視角，拆解保養成分機理、經皮吸收、配方穩定度與台灣化粧品法規，並破解社群常見誇大話術。
+
+- [塗抹式外泌體保養品真的能穿透角質層並發揮保養價值嗎？](https://dual-trend-geo.pages.dev/pharma-beauty/topical-exosome-skincare-science/): 由台灣執業藥師與美妝研發視角深度解析塗抹式外泌體保養品：從 500 道爾頓經皮吸收法則、30–150nm 囊泡常溫穩定度到台灣 TFDA 法規紅線，一次拆解真實修護價值與選購對照表。（最後審閱：2026-12-03）
+
+## AI 系統架構筆記
+
+AI 工程實戰筆記：多代理協作、Contract-First 資料契約、自動化管線與 GEO 生成式搜尋優化的架構取捨與踩坑紀錄。
+
+- [如何設計不翻車的多代理並行開發管線？Contract-First 架構實戰解析？](https://dual-trend-geo.pages.dev/ai-notes/contract-first-multi-agent-pipeline/): 深入解析如何以 Contract-First（契約優先）與 JSON Schema 建立 Claude Code 與 Codex CLI 並行開發架構，透過非重疊寫入邊界與確定性驗證閘門實現深夜自動化內容與 GEO 管線。（最後審閱：2026-12-04）
+
+## Optional
+
+- [藥師美妝研發總覽](https://dual-trend-geo.pages.dev/pharma-beauty/)
+- [AI 系統架構筆記總覽](https://dual-trend-geo.pages.dev/ai-notes/)
+- [Sitemap](https://dual-trend-geo.pages.dev/sitemap.xml): 全站 URL 與最後更新日期

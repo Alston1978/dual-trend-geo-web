@@ -1,0 +1,166 @@
+---
+import { render } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_NAME, TRACKS, absoluteUrl } from '../../site.config.mjs';
+import { buildArticleGraph } from '../lib/jsonld';
+import { getCategoryArticles, type GeoEntry } from '../lib/content';
+
+interface Props {
+  entry: GeoEntry;
+}
+
+const { entry } = Astro.props;
+const d = entry.data;
+const track = TRACKS[d.category];
+const canonical = absoluteUrl(d.canonical_path);
+const disclaimer = d.disclaimer ?? track.defaultDisclaimer;
+const { Content } = await render(entry);
+const related = (await getCategoryArticles(d.category)).filter((e) => e.data.slug !== d.slug).slice(0, 5);
+const { headers, rows, caption } = d.comparison_table;
+---
+
+<BaseLayout
+  title={d.seo_title}
+  rawTitle
+  description={d.seo_geo_summary}
+  canonical={canonical}
+  ogType="article"
+  jsonLd={buildArticleGraph(d)}
+  article={{ published: d.published_date, modified: d.updated_date, section: track.label, tags: d.tags }}
+>
+  <nav class="breadcrumb" aria-label="麵包屑導覽">
+    <ol>
+      <li><a href="/">{SITE_NAME}</a></li>
+      <li><a href={`/${d.category}/`}>{track.label}</a></li>
+      <li aria-current="page">{d.title_h1}</li>
+    </ol>
+  </nav>
+
+  <article class={`geo-article track-${d.category}`}>
+    <header class="article-header">
+      <p class="eyebrow">{track.label}</p>
+      <h1>{d.title_h1}</h1>
+      <dl class="article-dates">
+        <div>
+          <dt>發布日期</dt>
+          <dd><time datetime={d.published_date}>{d.published_date}</time></dd>
+        </div>
+        <div>
+          <dt>最後審閱</dt>
+          <dd><time datetime={d.updated_date}>{d.updated_date}</time></dd>
+        </div>
+      </dl>
+      <ul class="tag-list" aria-label="主題標籤">
+        {d.tags.map((t) => <li>{t}</li>)}
+      </ul>
+    </header>
+
+    <section class="answer-capsule" aria-labelledby="answer-first">
+      <h2 id="answer-first" class="answer-capsule__label">
+        {track.capsuleLabel}<span lang="en">Answer-First</span>
+      </h2>
+      <p class="answer-capsule__text">{d.answer_first_capsule}</p>
+    </section>
+
+    <aside class="author-card" aria-labelledby="author-heading">
+      <h2 id="author-heading" class="sr-only">作者專業資歷</h2>
+      <p class="author-card__badge">{track.badge}</p>
+      <p class="author-card__name">{d.author_person.name}</p>
+      <p class="author-card__title">{d.author_person.job_title}</p>
+      <div class="author-card__grid">
+        <div>
+          <p class="author-card__heading">專業資歷</p>
+          <ul class="credential-list">
+            {d.author_person.credentials.map((c) => <li>{c}</li>)}
+          </ul>
+        </div>
+        <div>
+          <p class="author-card__heading">專業領域</p>
+          <ul class="chip-list">
+            {d.author_person.knows_about.map((k) => <li>{k}</li>)}
+          </ul>
+        </div>
+      </div>
+    </aside>
+
+    <section class="comparison" aria-labelledby="comparison-heading">
+      <h2 id="comparison-heading">{caption}</h2>
+      <div class="table-scroll" role="region" aria-labelledby="comparison-heading" tabindex="0">
+        <table>
+          <caption class="sr-only">{caption}</caption>
+          <thead>
+            <tr>{headers.map((h) => <th scope="col">{h}</th>)}</tr>
+          </thead>
+          <tbody>
+            {
+              rows.map((row) => (
+                <tr>
+                  {row.map((cell, i) =>
+                    i === 0 ? <th scope="row">{cell}</th> : <td data-label={headers[i] ?? ''}>{cell}</td>,
+                  )}
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="prose">
+      <Content />
+    </div>
+
+    <section class="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">常見問題 FAQ</h2>
+      {
+        d.faqs.map((f, i) => (
+          <details class="faq__item" open={i === 0}>
+            <summary>
+              <h3>{f.question}</h3>
+            </summary>
+            <div class="faq__answer">
+              {f.answer.split(/\n{2,}/).map((para) => (
+                <p>{para}</p>
+              ))}
+            </div>
+          </details>
+        ))
+      }
+    </section>
+
+    <section class="citations" aria-labelledby="citations-heading">
+      <h2 id="citations-heading">參考文獻</h2>
+      <ol>
+        {
+          d.citations.map((c) => (
+            <li>
+              <cite>{c.url ? <a href={c.url} rel="noopener" target="_blank">{c.title}</a> : c.title}</cite>
+              <span class="citations__meta">
+                {c.publisher}（{c.year}）
+              </span>
+            </li>
+          ))
+        }
+      </ol>
+    </section>
+
+    <footer class="article-disclaimer">
+      <p><strong>免責聲明：</strong>{disclaimer}</p>
+    </footer>
+  </article>
+
+  {
+    related.length > 0 && (
+      <aside class="related" aria-labelledby="related-heading">
+        <h2 id="related-heading">同主題延伸閱讀</h2>
+        <ul>
+          {related.map((r) => (
+            <li>
+              <a href={r.data.canonical_path}>{r.data.title_h1}</a>
+            </li>
+          ))}
+        </ul>
+      </aside>
+    )
+  }
+</BaseLayout>

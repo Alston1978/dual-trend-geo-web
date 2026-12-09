@@ -1,0 +1,27 @@
+---
+import { TRACKS } from '../../site.config.mjs';
+import type { GeoEntry } from '../lib/content';
+
+interface Props {
+  entry: GeoEntry;
+  showTrack?: boolean;
+  headingLevel?: 2 | 3;
+}
+
+const { entry, showTrack = false, headingLevel = 3 } = Astro.props;
+const d = entry.data;
+const Heading = `h${headingLevel}` as 'h2' | 'h3';
+---
+
+<article class={`article-card track-${d.category}`}>
+  {showTrack && <p class="article-card__track">{TRACKS[d.category].label}</p>}
+  <Heading class="article-card__title">
+    <a href={d.canonical_path}>{d.title_h1}</a>
+  </Heading>
+  <p class="article-card__capsule">{d.answer_first_capsule}</p>
+  <p class="article-card__meta">
+    最後審閱 <time datetime={d.updated_date}>{d.updated_date}</time>
+    <span aria-hidden="true">·</span>
+    {d.author_person.job_title}
+  </p>
+</article>

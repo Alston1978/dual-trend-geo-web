@@ -1,0 +1,14 @@
+---
+import type { GetStaticPaths } from 'astro';
+import ArticlePage from '../../components/ArticlePage.astro';
+import { getCategoryArticles, type GeoEntry } from '../../lib/content';
+
+export const getStaticPaths = (async () => {
+  const entries = await getCategoryArticles('pharma-beauty');
+  return entries.map((entry) => ({ params: { slug: entry.data.slug }, props: { entry } }));
+}) satisfies GetStaticPaths;
+
+const { entry } = Astro.props as { entry: GeoEntry };
+---
+
+<ArticlePage entry={entry} />

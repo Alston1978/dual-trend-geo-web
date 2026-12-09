@@ -1,0 +1,56 @@
+# AI search / answer engines are explicitly welcome to crawl and cite this site.
+
+# OpenAI ChatGPT Search index
+User-agent: OAI-SearchBot
+Allow: /
+
+# OpenAI ChatGPT user-initiated browsing
+User-agent: ChatGPT-User
+Allow: /
+
+# OpenAI
+User-agent: GPTBot
+Allow: /
+
+# Perplexity search index
+User-agent: PerplexityBot
+Allow: /
+
+# Perplexity user-initiated fetch
+User-agent: Perplexity-User
+Allow: /
+
+# Anthropic
+User-agent: ClaudeBot
+Allow: /
+
+# Anthropic Claude search index
+User-agent: Claude-SearchBot
+Allow: /
+
+# Anthropic Claude user-initiated fetch
+User-agent: Claude-User
+Allow: /
+
+# Google Gemini / AI Overviews grounding
+User-agent: Google-Extended
+Allow: /
+
+# Google Search (AI Overviews source)
+User-agent: Googlebot
+Allow: /
+
+# Bing / Copilot
+User-agent: Bingbot
+Allow: /
+
+# Apple Intelligence
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://dual-trend-geo.pages.dev/sitemap.xml
+
+# LLM-readable site index: https://dual-trend-geo.pages.dev/llms.txt
