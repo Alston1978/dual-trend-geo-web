@@ -5,7 +5,7 @@ export const SITE_URL = (process.env.GEO_SITE_URL || 'https://dual-trend-geo-web
 export const SITE_NAME = process.env.GEO_SITE_NAME || '雙軌實證知識庫';
 export const SITE_LANG = 'zh-Hant-TW';
 export const SITE_DESCRIPTION =
-  '藥師背景 × 美妝研發視角的成分機理與台灣 TFDA 法規筆記，以及 AI 系統架構與多代理工程實戰筆記；每篇皆以結論先行、附參考文獻與最後審閱日期。';
+  '成分科學 × 配方實務視角的美妝與保健實驗室筆記，以及 AI 系統架構與多代理工程實戰筆記；每篇皆以結論先行、附參考文獻與最後審閱日期。';
 
 export const CATEGORY_ORDER = /** @type {const} */ (['pharma-beauty', 'ai-notes']);
 
@@ -15,12 +15,12 @@ export const TRACKS = {
     track: 'pharma',
     schemaOrgType: 'Article',
     label: '藥師美妝研發',
-    badge: '藥師背景 × 美妝研發視角',
-    capsuleLabel: '藥師結論膠囊',
+    badge: '成分科學 × 配方實務筆記',
+    capsuleLabel: '重點結論膠囊',
     description:
-      '具藥師與安全評估背景的化粧品研發實務者，從配方開發、安定性與經皮吸收視角，整理活性成分機理與台灣 TFDA 化粧品標示法規筆記。',
+      '用文獻與配方邏輯拆解熱門原料，過濾誇大話術，只留下看得懂的科學重點。',
     defaultDisclaimer:
-      '本文由具藥師與化粧品安全評估背景之研發實務者依公開皮膚科學文獻與台灣現行化粧品法規整理，僅供保養成分與配方科普，不涉及醫療診斷或特定商品功效宣稱；肌膚如有異常不適請諮詢皮膚科醫師。',
+      '本筆記依公開皮膚科學文獻與台灣現行化粧品法規整理，僅供保養成分與配方科普參考，不涉及醫療診斷或特定商品功效宣稱；肌膚如有異常不適請諮詢皮膚科醫師。',
   },
   'ai-notes': {
     category: 'ai-notes',

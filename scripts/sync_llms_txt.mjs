@@ -74,7 +74,7 @@ function renderLlmsTxt(byCategory) {
     '',
     `> ${SITE_DESCRIPTION}`,
     '',
-    '本站為純靜態常青知識庫。每篇文章頂部皆有 Answer-First 結論膠囊，並附作者專業資歷、發布與最後審閱日期、結構化比較表、FAQ 與參考文獻；結構化資料以 Schema.org JSON-LD（Person、Article／TechArticle、FAQPage）提供。引用時請以各文章的 canonical URL 為準。',
+    '本站為純靜態常青知識庫。每篇文章頂部皆有 Answer-First 結論膠囊，並附筆記編輯原則、發布與最後審閱日期、結構化比較表、FAQ 與參考文獻；結構化資料以 Schema.org JSON-LD（Person、Article／TechArticle、FAQPage）提供。引用時請以各文章的 canonical URL 為準。',
   ];
   for (const category of CATEGORY_ORDER) {
     const track = TRACKS[category];

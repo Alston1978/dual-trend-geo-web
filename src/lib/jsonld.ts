@@ -35,11 +35,7 @@ function personNode(d: GeoData): Node {
     '@type': 'Person',
     '@id': personId(d.category),
     name: p.name,
-    jobTitle: p.job_title,
-    hasCredential: p.credentials.map((c) => ({
-      '@type': 'EducationalOccupationalCredential',
-      name: c,
-    })),
+    description: d.category === 'pharma-beauty' ? '具藥師與美妝研發背景之內容編輯筆記' : p.job_title,
     knowsAbout: p.knows_about,
     url: absoluteUrl(`/${d.category}/`),
   };

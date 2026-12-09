@@ -12,7 +12,6 @@ interface Props {
 const { category } = Astro.props;
 const track = TRACKS[category];
 const entries = await getCategoryArticles(category);
-const primaryAuthor = entries.length > 0 ? entries[0].data.author_person : null;
 const path = `/${category}/`;
 const jsonLd = buildCollectionGraph({
   path,
@@ -40,36 +39,6 @@ const jsonLd = buildCollectionGraph({
     <p class="page-header__lead">{track.description}</p>
     <p class="page-header__count">共 {entries.length} 篇常青文章</p>
   </header>
-
-  {
-    primaryAuthor && (
-      <aside id="author" class={`author-card track-${category}`} aria-labelledby="author-heading">
-        <h2 id="author-heading" class="sr-only">作者背景與實務</h2>
-        <p class="author-card__badge">{track.badge}</p>
-        <p class="author-card__name">{primaryAuthor.name}</p>
-        <p class="author-card__title">{primaryAuthor.job_title}</p>
-        <div class="author-card__grid">
-          <div>
-            <p class="author-card__heading">背景與實務</p>
-            <ul class="credential-list">
-              {primaryAuthor.credentials.map((c) => (
-                <li>{c}</li>
-              ))}
-            </ul>
-          </div>
-          <div>
-            <p class="author-card__heading">關注領域</p>
-            <ul class="chip-list">
-              {primaryAuthor.knows_about.map((k) => (
-                <li>{k}</li>
-              ))}
-            </ul>
-          </div>
-        </div>
-      </aside>
-    )
-  }
-
   <section aria-label={`${track.label}文章列表`} class="card-list">
     {entries.map((e) => <ArticleCard entry={e} headingLevel={2} />)}
     {entries.length === 0 && <p>目前尚無文章。</p>}

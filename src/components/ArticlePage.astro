@@ -63,19 +63,19 @@ const { headers, rows, caption } = d.comparison_table;
     </section>
 
     <aside id="author" class="author-card" aria-labelledby="author-heading">
-      <h2 id="author-heading" class="sr-only">作者背景與實務</h2>
+      <h2 id="author-heading" class="sr-only">筆記編輯原則與關注主題</h2>
       <p class="author-card__badge">{track.badge}</p>
       <p class="author-card__name">{d.author_person.name}</p>
       <p class="author-card__title">{d.author_person.job_title}</p>
       <div class="author-card__grid">
         <div>
-          <p class="author-card__heading">背景與實務</p>
+          <p class="author-card__heading">筆記原則</p>
           <ul class="credential-list">
             {d.author_person.credentials.map((c) => <li>{c}</li>)}
           </ul>
         </div>
         <div>
-          <p class="author-card__heading">關注領域</p>
+          <p class="author-card__heading">關注主題</p>
           <ul class="chip-list">
             {d.author_person.knows_about.map((k) => <li>{k}</li>)}
           </ul>

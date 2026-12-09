@@ -108,23 +108,20 @@ async function verifyArticle(data, bannedTerms) {
 
   const person = nodes.find((n) => hasType(n, 'Person'));
   check(`${tag} Person node`, person, person?.name);
-  const creds = Array.isArray(person?.hasCredential) ? person.hasCredential : [];
-  check(
-    `${tag} Person.hasCredential matches author_person.credentials`,
-    creds.length === data.author_person.credentials.length &&
-      creds.every((c, i) => c.name === data.author_person.credentials[i]),
-    `${creds.length} credential(s)`,
-  );
+  check(`${tag} Person.name = author_person.name`, person?.name === data.author_person.name, person?.name);
+  check(`${tag} Person has no resume hasCredential block`, person?.hasCredential === undefined);
   if (data.category === 'pharma-beauty') {
     check(
-      `${tag} Person.hasCredential includes pharmacist licence`,
-      creds.some((c) => /藥師/.test(c.name ?? '')),
-      creds.map((c) => c.name).join(' | '),
+      `${tag} Person.description matches editorial note`,
+      person?.description === '具藥師與美妝研發背景之內容編輯筆記',
+      person?.description,
     );
   }
   check(
     `${tag} Person.knowsAbout`,
-    Array.isArray(person?.knowsAbout) && person.knowsAbout.length >= 2,
+    Array.isArray(person?.knowsAbout) &&
+      person.knowsAbout.length === data.author_person.knows_about.length &&
+      person.knowsAbout.every((k, i) => k === data.author_person.knows_about[i]),
     person?.knowsAbout?.join(' | '),
   );
 
