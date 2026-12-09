@@ -62,20 +62,20 @@ const { headers, rows, caption } = d.comparison_table;
       <p class="answer-capsule__text">{d.answer_first_capsule}</p>
     </section>
 
-    <aside class="author-card" aria-labelledby="author-heading">
-      <h2 id="author-heading" class="sr-only">作者專業資歷</h2>
+    <aside id="author" class="author-card" aria-labelledby="author-heading">
+      <h2 id="author-heading" class="sr-only">作者背景與實務</h2>
       <p class="author-card__badge">{track.badge}</p>
       <p class="author-card__name">{d.author_person.name}</p>
       <p class="author-card__title">{d.author_person.job_title}</p>
       <div class="author-card__grid">
         <div>
-          <p class="author-card__heading">專業資歷</p>
+          <p class="author-card__heading">背景與實務</p>
           <ul class="credential-list">
             {d.author_person.credentials.map((c) => <li>{c}</li>)}
           </ul>
         </div>
         <div>
-          <p class="author-card__heading">專業領域</p>
+          <p class="author-card__heading">關注領域</p>
           <ul class="chip-list">
             {d.author_person.knows_about.map((k) => <li>{k}</li>)}
           </ul>

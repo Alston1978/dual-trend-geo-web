@@ -51,6 +51,6 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://dual-trend-geo.pages.dev/sitemap.xml
+Sitemap: https://dual-trend-geo-web.pages.dev/sitemap.xml
 
-# LLM-readable site index: https://dual-trend-geo.pages.dev/llms.txt
+# LLM-readable site index: https://dual-trend-geo-web.pages.dev/llms.txt

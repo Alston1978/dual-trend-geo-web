@@ -1,11 +1,11 @@
 // Single source of truth for site-wide settings.
 // Imported by astro.config.mjs, src/**, and scripts/*.mjs (prebuild sync, verify, pack_to_md).
 
-export const SITE_URL = (process.env.GEO_SITE_URL || 'https://geo.example.com').replace(/\/+$/, '');
+export const SITE_URL = (process.env.GEO_SITE_URL || 'https://dual-trend-geo-web.pages.dev').replace(/\/+$/, '');
 export const SITE_NAME = process.env.GEO_SITE_NAME || '雙軌實證知識庫';
 export const SITE_LANG = 'zh-Hant-TW';
 export const SITE_DESCRIPTION =
-  '台灣執業藥師 × 美妝研發視角的成分機理與法規實證，以及 AI 系統架構與多代理工程實戰筆記；每篇皆以結論先行、附參考文獻與最後審閱日期。';
+  '藥師背景 × 美妝研發視角的成分機理與台灣 TFDA 法規筆記，以及 AI 系統架構與多代理工程實戰筆記；每篇皆以結論先行、附參考文獻與最後審閱日期。';
 
 export const CATEGORY_ORDER = /** @type {const} */ (['pharma-beauty', 'ai-notes']);
 
@@ -15,12 +15,12 @@ export const TRACKS = {
     track: 'pharma',
     schemaOrgType: 'Article',
     label: '藥師美妝研發',
-    badge: '台灣執業藥師／美妝研發視角',
+    badge: '藥師背景 × 美妝研發視角',
     capsuleLabel: '藥師結論膠囊',
     description:
-      '台灣執業藥師以美妝配方研發視角，拆解保養成分機理、經皮吸收、配方穩定度與台灣化粧品法規，並破解社群常見誇大話術。',
+      '具藥師與安全評估背景的化粧品研發實務者，從配方開發、安定性與經皮吸收視角，整理活性成分機理與台灣 TFDA 化粧品標示法規筆記。',
     defaultDisclaimer:
-      '本文僅供保養成分與化粧品法規科普，不涉及醫療診斷或特定商品功效宣稱；肌膚出現異常狀況請諮詢皮膚科醫師。',
+      '本文由具藥師與化粧品安全評估背景之研發實務者依公開皮膚科學文獻與台灣現行化粧品法規整理，僅供保養成分與配方科普，不涉及醫療診斷或特定商品功效宣稱；肌膚如有異常不適請諮詢皮膚科醫師。',
   },
   'ai-notes': {
     category: 'ai-notes',

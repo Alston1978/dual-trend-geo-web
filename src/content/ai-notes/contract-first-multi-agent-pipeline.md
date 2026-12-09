@@ -83,7 +83,7 @@ disclaimer: 本文為 AI 系統架構與自動化工程實戰筆記，實際生�
 
 - **把業務規則直接寫進 JSON Schema：** 例如強制 GEO 長文結論膠囊 `maxLength: 80`、H1 標題匹配問號結尾正規表達式、法規違規殘留陣列 `maxItems: 0`。
 - **完整支援 `--dry-run` 與單步重跑 `--step`：** 任何單一環節（如 Playwright 截圖版面微調）都能獨立重跑驗證，不必重新消耗上游 LLM 推論額度。
-- **對外發布堅持最小權限與人工確認：** 涉及醫療美妝法規的高敏感內容，一律經由 Telegram Inline Keyboard 人工確認後才呼叫 Threads 與 Git 部署。
+- **對外發布堅持最小權限與人工確認：** 涉及化粧品與保健食品法規的高敏感內容，一律經由 Telegram Inline Keyboard 人工確認後才呼叫 Threads 與 Git 部署。
 
 ## 四、常見問題 FAQ
 
