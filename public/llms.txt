@@ -16,6 +16,7 @@
 AI 工程實戰筆記：多代理協作、Contract-First 資料契約、自動化管線與 GEO 生成式搜尋優化的架構取捨與踩坑紀錄。
 
 - [如何設計不翻車的多代理並行開發管線？Contract-First 架構實戰解析？](https://dual-trend-geo-web.pages.dev/ai-notes/contract-first-multi-agent-pipeline/): 深入解析如何以 Contract-First（契約優先）與 JSON Schema 建立 Claude Code 與 Codex CLI 並行開發架構，透過非重疊寫入邊界與確定性驗證閘門實現深夜自動化內容與 GEO 管線。（最後審閱：2026-12-04）
+- [AI Agent 的記憶怎麼設計，才能真的越用越懂你？](https://dual-trend-geo-web.pages.dev/ai-notes/ai-agent-memory-architecture/): AI Agent 記憶應拆成三層：Context Window 管當下任務、向量 RAG 管語意召回、結構化長期記憶以 Schema 保存偏好與事實。真正決定品質的是寫入抽取、衝突整併與遺忘策略，而不是存了多少對話。（最後審閱：2026-12-10）
 
 ## Optional
 
