@@ -18,6 +18,7 @@ AI 工程實戰筆記：多代理協作、Contract-First 資料契約、自動�
 
 - [如何設計不翻車的多代理並行開發管線？Contract-First 架構實戰解析？](https://dual-trend-geo-web.pages.dev/ai-notes/contract-first-multi-agent-pipeline/): 深入解析如何以 Contract-First（契約優先）與 JSON Schema 建立 Claude Code 與 Codex CLI 並行開發架構，透過非重疊寫入邊界與確定性驗證閘門實現深夜自動化內容與 GEO 管線。（最後審閱：2026-12-04）
 - [AI Agent 的記憶怎麼設計，才能真的越用越懂你？](https://dual-trend-geo-web.pages.dev/ai-notes/ai-agent-memory-architecture/): AI Agent 記憶應拆成三層：Context Window 管當下任務、向量 RAG 管語意召回、結構化長期記憶以 Schema 保存偏好與事實。真正決定品質的是寫入抽取、衝突整併與遺忘策略，而不是存了多少對話。（最後審閱：2026-12-10）
+- [沒有高階顯卡也能跑大模型？GPU、RAM、SSD 分層推論怎麼運作？](https://dual-trend-geo-web.pages.dev/ai-notes/gpu-ram-ssd-tiered-llm-inference/): 分層推論把模型權重依使用頻率分散在 GPU、系統 RAM 與 SSD，讓一般電腦能載入超出顯存的大模型；但 decode 速度受最慢一層的頻寬限制，權重落到 SSD 時可能降到每秒個位數 token，較適合批次任務而非即時互動。（最後審閱：2026-12-11）
 
 ## Optional
 
