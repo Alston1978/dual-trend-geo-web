@@ -10,6 +10,7 @@
 
 - [植物胞外體（植物來源細胞外囊泡）保養品塗在臉上，真的能被肌膚利用嗎？](https://dual-trend-geo-web.pages.dev/pharma-beauty/topical-plant-ev-skincare-science/): 植物胞外體（植物來源細胞外囊泡）是粒徑約 30–200 奈米的脂質雙層囊泡，依 500 道爾頓法則難以完整穿越角質層，保養作用以肌膚表面保水與維持屏障健康為主。本文對照植物胞外體、米發酵萃取物與人源外泌體之台灣 TFDA 法規規範與配方穩定關鍵。（最後審閱：2026-12-09）
 - [塗抹式外泌體保養品真的能穿透角質層並發揮保養價值嗎？](https://dual-trend-geo-web.pages.dev/pharma-beauty/topical-exosome-skincare-science/): 從成分科學與配方實務視角解析塗抹式囊泡保養品：涵蓋 500 道爾頓經皮吸收法則、30–150nm 囊泡水相穩定度，以及台灣 TFDA 對人源外泌體個案審查與植物胞外體（植物來源細胞外囊泡）的標示規範。（最後審閱：2026-12-09）
+- [韓國爆紅的 PDRN 保養品是什麼？「奈米化」真的比較好吸收嗎？](https://dual-trend-geo-web.pages.dev/pharma-beauty/topical-pdrn-skincare-nano-science/): PDRN 是鮭魚等來源精製的 DNA 片段，分子量約 50–1,500 kDa，遠高於 500 道爾頓法則，塗抹主要停留在表淺角質層發揮保濕潤澤；「奈米化」多指載體粒徑，影響膚觸與穩定度，不代表作用更深入。（最後審閱：2026-12-11）
 
 ## AI 系統架構筆記
 
