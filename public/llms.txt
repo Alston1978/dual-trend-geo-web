@@ -13,6 +13,7 @@
 - [A醇、維他命C、水楊酸，保養成分到底各負責什麼？](https://dual-trend-geo-web.pages.dev/pharma-beauty/retinol-vitamin-c-salicylic-acid-skincare-roles/): A醇屬角質代謝類、維他命C屬抗氧化類、水楊酸屬溶解油脂類。本文拆解三者的作用部位、常見濃度與 pH 條件、配方穩定關鍵，並說明早晚分時段使用、搭配保濕與防曬的合規保養邏輯。（最後審閱：2026-12-13）
 - [保養品同時放4種神經醯胺，保濕效果真的會加倍嗎？](https://dual-trend-geo-web.pages.dev/pharma-beauty/ceramide-types-ratio-skin-barrier-science/): 神經醯胺種類多不代表保濕力倍增。角質細胞間脂質由神經醯胺、膽固醇與游離脂肪酸以接近等莫耳比例排成層狀結構，選購時應看型別搭配、成分排序與是否同時添加膽固醇與脂肪酸。（最後審閱：2026-12-16）
 - [塗抹式外泌體保養品真的能穿透角質層並發揮保養價值嗎？](https://dual-trend-geo-web.pages.dev/pharma-beauty/topical-exosome-skincare-science/): 從成分科學與配方實務視角解析塗抹式囊泡保養品：涵蓋 500 道爾頓經皮吸收法則、30–150nm 囊泡水相穩定度，以及台灣 TFDA 對人源外泌體個案審查與植物胞外體（植物來源細胞外囊泡）的標示規範。（最後審閱：2026-12-13）
+- [防曬係數明明夠高，為什麼實際防護力還是會打折？](https://dual-trend-geo-web.pages.dev/pharma-beauty/sunscreen-spf-real-world-protection-application-amount/): 防曬瓶身上的 SPF 是以每平方公分 2 毫克的標準塗抹量測得，日常擦得較薄、漏擦或沒有補擦時，實際防護會低於標示。本文整理 UVB 與 UVA 的差異、臉部用量估算、SPF30 與 SPF50 的差距、陰天與室內防曬判斷，以及上妝後的補擦方式。（最後審閱：2026-12-24）
 
 ## AI 系統架構筆記
 
