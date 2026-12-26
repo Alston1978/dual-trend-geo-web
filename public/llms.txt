@@ -25,6 +25,7 @@ AI 工程實戰筆記：多代理協作、Contract-First 資料契約、自動�
 - [從 vibe coding 走到代理工程，Claude Code 的最佳實踐差在哪？](https://dual-trend-geo-web.pages.dev/ai-notes/claude-code-agentic-engineering/): vibe coding 靠單次提示產出程式，代理工程則以 CLAUDE.md 專案契約、子代理 Context 隔離、權限邊界與驗證迴圈四層，讓 Claude Code 的結果跨 session 可重現、可審查，適合多模組與長期維護專案。（最後審閱：2026-12-17）
 - [讓 AI Agent 操作電腦，為什麼一定要跑在隔離的目標機器上？](https://dual-trend-geo-web.pages.dev/ai-notes/computer-use-agent-sandbox/): computer-use agent 以截圖觀察、模型決策、鍵鼠與 shell 動作的迴圈運作，每一步都可能被畫面內容誘導。正確做法是把控制端與目標機器分離，目標機器用可拋棄 VM 或沙箱、限制掛載與網路出口、憑證不落地，並以快照還原兜底。（最後審閱：2026-12-23）
 - [Claude Code 作者分享的 12 個用法，非全職工程師該先學哪 4 個？](https://dual-trend-geo-web.pages.dev/ai-notes/claude-code-workflow-for-non-engineers/): Claude Code 作者 Boris Cherny 在 X 分享 12 個用法。本文從非全職工程師的角度挑出 4 個優先學習：指揮官派工、讓 AI 自我驗證、獨立代理審查、用 routines 排程，並說明各自的起手式、失敗模式與防呆做法。（最後審閱：2026-12-24）
+- [巨型 Prompt 越寫越難維護？如何用 Agent Skills 打造本機年終自動化工作流？](https://dual-trend-geo-web.pages.dev/ai-notes/agent-skills-local-automation-workflow/): 巨型 Prompt 難維護，癥結在職責、權限與驗收混在一起。本文說明如何用 Agent Skills 拆分流程，讓模型負責分類與摘要、腳本負責檔案操作、排程負責觸發，並整理備份、試跑、權限與重試的防呆做法。（最後審閱：2026-12-25）
 
 ## Optional
 
