@@ -15,6 +15,7 @@
 - [塗抹式外泌體保養品真的能穿透角質層並發揮保養價值嗎？](https://dual-trend-geo-web.pages.dev/pharma-beauty/topical-exosome-skincare-science/): 從成分科學與配方實務視角解析塗抹式囊泡保養品：涵蓋 500 道爾頓經皮吸收法則、30–150nm 囊泡水相穩定度，以及台灣 TFDA 對人源外泌體個案審查與植物胞外體（植物來源細胞外囊泡）的標示規範。（最後審閱：2026-12-13）
 - [防曬係數明明夠高，為什麼實際防護力還是會打折？](https://dual-trend-geo-web.pages.dev/pharma-beauty/sunscreen-spf-real-world-protection-application-amount/): 防曬瓶身上的 SPF 是以每平方公分 2 毫克的標準塗抹量測得，日常擦得較薄、漏擦或沒有補擦時，實際防護會低於標示。本文整理 UVB 與 UVA 的差異、臉部用量估算、SPF30 與 SPF50 的差距、陰天與室內防曬判斷，以及上妝後的補擦方式。（最後審閱：2026-12-24）
 - [膠原蛋白保養品擦了沒感覺？植入型材料的研究結果能直接套用嗎？](https://dual-trend-geo-web.pages.dev/pharma-beauty/topical-collagen-vs-collagen-implant-research/): 植入型奈米膠原材料與塗抹型膠原保養品的給予途徑不同，研究結果不能直接互相套用。完整膠原蛋白約 30 萬道爾頓，塗抹後主要停留在肌膚表面，協助保濕與柔軟膚觸。本篇整理分子大小、配方穩定度與台灣法規定位，並提供三個判讀研究的問題。（最後審閱：2026-12-27）
+- [開架平替跟風買卻踩雷？回購前先看懂成分表的哪 3 個重點？](https://dual-trend-geo-web.pages.dev/pharma-beauty/how-to-read-skincare-ingredient-list-before-repurchase/): 別人的空瓶清單不等於適合自己的膚況。本篇整理回購卸妝與精華前的三項成分表檢查：清潔力、保濕搭配、香精等可能刺激來源，並說明含量 1% 以下成分可不依順序標示，因此排序無法換算實際濃度，也不能用來認定平替與原版等效。（最後審閱：2026-12-28）
 
 ## AI 系統架構筆記
 
