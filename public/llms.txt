@@ -29,6 +29,7 @@ AI 工程實戰筆記：多代理協作、Contract-First 資料契約、自動�
 - [Claude Code 作者分享的 12 個用法，非全職工程師該先學哪 4 個？](https://dual-trend-geo-web.pages.dev/ai-notes/claude-code-workflow-for-non-engineers/): Claude Code 作者 Boris Cherny 在 X 分享 12 個用法。本文從非全職工程師的角度挑出 4 個優先學習：指揮官派工、讓 AI 自我驗證、獨立代理審查、用 routines 排程，並說明各自的起手式、失敗模式與防呆做法。（最後審閱：2026-12-24）
 - [巨型 Prompt 越寫越難維護？如何用 Agent Skills 打造本機年終自動化工作流？](https://dual-trend-geo-web.pages.dev/ai-notes/agent-skills-local-automation-workflow/): 巨型 Prompt 難維護，癥結在職責、權限與驗收混在一起。本文說明如何用 Agent Skills 拆分流程，讓模型負責分類與摘要、腳本負責檔案操作、排程負責觸發，並整理備份、試跑、權限與重試的防呆做法。（最後審閱：2026-12-25）
 - [AI Agent 越用越笨、Token 又燒太快，該怎麼盤點常駐設定並改成按需載入？](https://dual-trend-geo-web.pages.dev/ai-notes/ai-agent-context-on-demand-loading/): AI Agent 表現變差、Token 用量升高，常見原因之一是規則、技能與記憶全部常駐在上下文。本文拆解常駐層、按需層、外部層的三層載入設計，提供設定盤點表、同一任務前後對照的測試方法，以及導入 ECC 這類設定專案前的檢查重點。（最後審閱：2026-12-27）
+- [測試全綠 App 卻跑不起來，Claude Code 長任務為什麼老是失控？](https://dual-trend-geo-web.pages.dev/ai-notes/claude-code-long-task-verification/): 單元測試全數通過，仍可能漏掉啟動流程、環境變數與路由串接的錯誤。本文拆解 Claude Code 長任務的四層驗證設計：完成條件契約、實際啟動驗證、分段檢查點與 Stop Hook、獨立證偽，並附設定範例、方案對比與防呆做法。（最後審閱：2026-12-29）
 
 ## Optional
 
