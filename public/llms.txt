@@ -33,6 +33,7 @@ AI 工程實戰筆記：多代理協作、Contract-First 資料契約、自動�
 - [AI Agent 越用越笨、Token 又燒太快，該怎麼盤點常駐設定並改成按需載入？](https://dual-trend-geo-web.pages.dev/ai-notes/ai-agent-context-on-demand-loading/): AI Agent 表現變差、Token 用量升高，常見原因之一是規則、技能與記憶全部常駐在上下文。本文拆解常駐層、按需層、外部層的三層載入設計，提供設定盤點表、同一任務前後對照的測試方法，以及導入 ECC 這類設定專案前的檢查重點。（最後審閱：2026-12-27）
 - [測試全綠 App 卻跑不起來，Claude Code 長任務為什麼老是失控？](https://dual-trend-geo-web.pages.dev/ai-notes/claude-code-long-task-verification/): 單元測試全數通過，仍可能漏掉啟動流程、環境變數與路由串接的錯誤。本文拆解 Claude Code 長任務的四層驗證設計：完成條件契約、實際啟動驗證、分段檢查點與 Stop Hook、獨立證偽，並附設定範例、方案對比與防呆做法。（最後審閱：2026-12-29）
 - [Opus 5.6 越做越多、對話一直壓縮，Token 是這樣燒掉的嗎？](https://dual-trend-geo-web.pages.dev/ai-notes/claude-code-scope-creep-task-contract/): 有用戶回報 Opus 5.6 擴大任務範圍、每日壓縮由 33 次增至 79 次。本文拆解範圍擴張消耗 Context 的可能機制，提供非目標、完成條件、停手點的任務契約寫法，以及用壓縮紀錄做前後對照的方法。（最後審閱：2026-12-30）
+- [Skill 明明改好了，Claude 壓縮對話後為何還照舊版做？](https://dual-trend-geo-web.pages.dev/ai-notes/claude-code-skill-stale-after-compaction/): GitHub issue 回報指出，Claude Code 在 Context 壓縮後重播的 Skill 可能是呼叫當下的舊文字。本文說明檔案與對話快照的差異、重新載入方式，以及用版本標記和行為測試確認新版生效的方法。（最後審閱：2026-12-31）
 
 ## Optional
 
