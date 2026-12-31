@@ -35,6 +35,7 @@ AI 工程實戰筆記：多代理協作、Contract-First 資料契約、自動�
 - [測試全綠 App 卻跑不起來，Claude Code 長任務為什麼老是失控？](https://dual-trend-geo-web.pages.dev/ai-notes/claude-code-long-task-verification/): 單元測試全數通過，仍可能漏掉啟動流程、環境變數與路由串接的錯誤。本文拆解 Claude Code 長任務的四層驗證設計：完成條件契約、實際啟動驗證、分段檢查點與 Stop Hook、獨立證偽，並附設定範例、方案對比與防呆做法。（最後審閱：2026-12-29）
 - [Opus 5.6 越做越多、對話一直壓縮，Token 是這樣燒掉的嗎？](https://dual-trend-geo-web.pages.dev/ai-notes/claude-code-scope-creep-task-contract/): 有用戶回報 Opus 5.6 擴大任務範圍、每日壓縮由 33 次增至 79 次。本文拆解範圍擴張消耗 Context 的可能機制，提供非目標、完成條件、停手點的任務契約寫法，以及用壓縮紀錄做前後對照的方法。（最後審閱：2026-12-30）
 - [Skill 明明改好了，Claude 壓縮對話後為何還照舊版做？](https://dual-trend-geo-web.pages.dev/ai-notes/claude-code-skill-stale-after-compaction/): GitHub issue 回報指出，Claude Code 在 Context 壓縮後重播的 Skill 可能是呼叫當下的舊文字。本文說明檔案與對話快照的差異、重新載入方式，以及用版本標記和行為測試確認新版生效的方法。（最後審閱：2026-12-31）
+- [Claude Code 的 MEMORY.md 超過 200 行，為什麼後面的規則沒被讀到？](https://dual-trend-geo-web.pages.dev/ai-notes/claude-code-memory-md-line-limit/): Claude Code 開場只載入 MEMORY.md 前 200 行或 25KB，超過的部分不會在開場送進 context。本文說明目錄化記憶架構、主題檔按需讀取的路由寫法，以及 Mac、Linux 與 PowerShell 的檢查指令。（最後審閱：2026-12-31）
 
 ## Optional
 
