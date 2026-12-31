@@ -18,6 +18,7 @@
 - [開架平替跟風買卻踩雷？回購前先看懂成分表的哪 3 個重點？](https://dual-trend-geo-web.pages.dev/pharma-beauty/how-to-read-skincare-ingredient-list-before-repurchase/): 別人的空瓶清單不等於適合自己的膚況。本篇整理回購卸妝與精華前的三項成分表檢查：清潔力、保濕搭配、香精等可能刺激來源，並說明含量 1% 以下成分可不依順序標示，因此排序無法換算實際濃度，也不能用來認定平替與原版等效。（最後審閱：2026-12-28）
 - [防曬擦完臉色越來越暗沉，是沒卸乾淨、氧化，還是質地根本選錯了？](https://dual-trend-geo-web.pages.dev/pharma-beauty/sunscreen-dull-skin-tone-causes/): 防曬後臉色變暗，常見成因有三種：皮脂潤濕粉體、粉體分散不均，以及防曬尚未成膜就疊擦底妝。本篇從折射率與配方穩定度說明色調變化的原理，並依用量、等待時間、質地的順序整理自我檢查方式，同時釐清「氧化」與「沒卸乾淨」兩種常見誤解。（最後審閱：2026-12-29）
 - [擦 A 醇脫皮刺痛又泛紅，還要繼續硬撐嗎？](https://dual-trend-geo-web.pages.dev/pharma-beauty/retinol-peeling-irritation-routine-guide/): 擦 A 醇出現脫皮、刺痛、泛紅時不建議硬撐。本文從視黃醇轉化路徑與角質屏障出發，整理擦太勤、同晚疊酸、保濕不足三個常見地雷，並說明調整方式、停用時機與常見迷思。（最後審閱：2026-12-30）
+- [玻尿酸、維C、A醇、胜肽可以一起擦嗎？早晚順序與頻率怎麼排？](https://dual-trend-geo-web.pages.dev/pharma-beauty/layering-hyaluronic-acid-vitamin-c-retinol-peptides/): 玻尿酸、維生素C、A醇、胜肽能否併用，取決於濃度、pH、劑型與個人耐受度。本文整理四類成分的角色與穩定條件、早晚順序與使用頻率，以及出現泛紅刺痛時如何找出可能原因。（最後審閱：2026-12-31）
 
 ## AI 系統架構筆記
 
